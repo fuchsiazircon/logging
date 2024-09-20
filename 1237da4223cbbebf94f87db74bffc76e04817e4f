@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33ccf106_0e386fa2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2024-09-20T23:17:23Z",
+      "side": 1,
+      "message": "I plan to roll this along with the other android libraries that we carry, see the integration review for details",
+      "revId": "1237da4223cbbebf94f87db74bffc76e04817e4f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
